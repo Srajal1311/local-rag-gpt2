@@ -1,0 +1,28 @@
+# Virtual env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+
+# Local data / big stuff (don’t commit your PDFs or local models)
+documents/*
+!documents/.gitkeep
+models/
+cache/
+checkpoints/
+
+# Logs
+*.log

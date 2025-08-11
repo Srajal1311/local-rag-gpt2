@@ -1,0 +1,4 @@
+Set-Content -Encoding UTF8 .env.example @(
+'# Copy to .env and fill your real key',
+'PINECONE_API_KEY=YOUR_PINECONE_KEY_HERE'
+)
